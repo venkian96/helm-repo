@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  best-commerce:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2025-08-30T15:26:45.740940827Z"
+    description: A Helm chart for Best Commerce app
+    digest: b10feb7fc98b08dccc32bbb29c3bde95c46ecc6833e532a6b0b347153a105208
+    name: best-commerce
+    type: application
+    urls:
+    - https://venki96.github.io/helm-repo/best-commerce-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-08-30T15:26:45.738916339Z"
